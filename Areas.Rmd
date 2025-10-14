@@ -19,3 +19,13 @@ AreaCirc<-2*pi*r^2
 l<-2
 AreaCuad<-4*l
 ```
+
+# Área triángulo
+```{r}
+base<-23
+h<-2
+AreaTriang<-base*h/2
+```
+
+
+
