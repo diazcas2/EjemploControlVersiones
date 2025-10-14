@@ -10,4 +10,4 @@ LongitudCirc<-function(r){
 a<-2
 b<-23
 
-PerimetroRect<-2*a+2*b
+PerimetroRect<-2*(a+b)
