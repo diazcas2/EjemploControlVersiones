@@ -34,3 +34,12 @@ b<-4
 AreaRest<-a*b
 ```
 
+# Área trapecio
+```{r}
+B<-5
+b<-3
+h<-2
+
+AreaTrap<-h*(B+b)/2
+```
+
