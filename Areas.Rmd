@@ -14,4 +14,8 @@ knitr::opts_chunk$set(echo = TRUE)
 r<-0.5
 AreaCirc<-2*pi*r^2
 ```
-
+# Área cuadrado
+```{r}
+l<-2
+AreaCuad<-4*l
+```
